@@ -5,8 +5,8 @@
 "areas": [
 "District Of Columbia"
 ],
-"props": 20903,
-"deals": 3372,
+"props": 20892,
+"deals": 3369,
 "note": "DC lots with owner, care-of, use, assessed value, last sale date and price."
 },
 "VT": {
@@ -271,7 +271,7 @@
 "Woodstock",
 "Worcester"
 ],
-"props": 26609,
+"props": 26612,
 "deals": 0,
 "note": "Vermont grand list: owner, mailing, category, listed value; no sale dates in the statewide layer."
 },
@@ -353,7 +353,7 @@
 "Wilson",
 "Yadkin"
 ],
-"props": 207532,
+"props": 206981,
 "deals": 0,
 "note": "NC OneMap has owner, mailing, use, value and sale date; sale prices are not in the statewide layer."
 },
@@ -385,7 +385,7 @@
 "Franklin"
 ],
 "props": 67211,
-"deals": 13115,
+"deals": 13145,
 "note": "Cuyahoga (Cleveland) and Franklin (Columbus) counties: owner, mailing, use, sale date and price, values."
 },
 "MI": {
@@ -424,7 +424,7 @@
 "areas": [
 "Pima"
 ],
-"props": 19814,
+"props": 19809,
 "deals": 0,
 "note": "Pima County (Tucson): owner, mailing, use, full cash value, last recording date. Maricopa (Phoenix) to follow from the assessor download."
 },
@@ -435,7 +435,7 @@
 "Denver"
 ],
 "props": 19244,
-"deals": 4570,
+"deals": 4572,
 "note": "Denver: owner, mailing, class, zoning, commercial gross/net area, year built, units, appraised and assessed values, last sale date and price."
 },
 "WI": {
