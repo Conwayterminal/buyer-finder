@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-01 08:49 UTC",
+"generated": "2026-12-01 09:25 UTC",
 "markets": {
 "AZ": {
 "props": 19809,
@@ -122,8 +122,8 @@
 "stale": false
 },
 "WA": {
-"props": 32273,
-"deals": 6656,
+"props": 32265,
+"deals": 6654,
 "refreshed": "2026-12-01",
 "stale": false
 },
@@ -135,7 +135,7 @@
 }
 },
 "totals": {
-"props": 3179047,
-"deals": 563052
+"props": 3179039,
+"deals": 563050
 }
 }
