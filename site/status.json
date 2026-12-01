@@ -1,145 +1,141 @@
 {
-"generated": "2026-11-30 18:25 UTC",
+"generated": "2026-12-01 01:31 UTC",
 "markets": {
 "AZ": {
 "props": 19809,
 "deals": 0,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "CA": {
 "props": 209367,
 "deals": 43281,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "CO": {
 "props": 19244,
 "deals": 4572,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "CT": {
 "props": 127708,
 "deals": 29428,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "DC": {
 "props": 20892,
 "deals": 3369,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "FL": {
 "props": 602806,
 "deals": 66063,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "GA": {
 "props": 23524,
 "deals": 0,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "IL": {
 "props": 169044,
 "deals": 36126,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "IN": {
 "props": 20856,
 "deals": 0,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "MA": {
 "props": 229361,
 "deals": 57847,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "MI": {
 "props": 37347,
 "deals": 7216,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "MN": {
 "props": 47901,
 "deals": 0,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "NC": {
 "props": 208453,
 "deals": 0,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "NJ": {
 "props": 355763,
 "deals": 133873,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "NY": {
 "props": 269761,
 "deals": 41323,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "NYS": {
 "props": 270362,
 "deals": 0,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "OH": {
 "props": 67211,
 "deals": 13145,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "PA": {
 "props": 111317,
 "deals": 27022,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "TX": {
 "props": 302189,
 "deals": 90976,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "VT": {
 "props": 26612,
 "deals": 0,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "WA": {
 "props": 32273,
 "deals": 6656,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 },
 "WI": {
 "props": 7212,
 "deals": 1942,
-"refreshed": "2026-11-29",
+"refreshed": "2026-11-30",
 "stale": false
 }
 },
 "totals": {
 "props": 3179012,
 "deals": 562839
-},
-"watchdog": {
-"checked": "2026-11-30 18:25 UTC",
-"failed_runs_24h": []
 }
 }
