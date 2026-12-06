@@ -5,8 +5,8 @@
 "areas": [
 "District Of Columbia"
 ],
-"props": 20892,
-"deals": 3369,
+"props": 20869,
+"deals": 3373,
 "note": "DC lots with owner, care-of, use, assessed value, last sale date and price."
 },
 "VT": {
@@ -271,7 +271,7 @@
 "Woodstock",
 "Worcester"
 ],
-"props": 26612,
+"props": 26610,
 "deals": 0,
 "note": "Vermont grand list: owner, mailing, category, listed value; no sale dates in the statewide layer."
 },
@@ -373,7 +373,7 @@
 "areas": [
 "Marion"
 ],
-"props": 20856,
+"props": 20858,
 "deals": 0,
 "note": "Marion County (Indianapolis): owner, mailing, property class, assessed values."
 },
@@ -384,8 +384,8 @@
 "Cuyahoga",
 "Franklin"
 ],
-"props": 67211,
-"deals": 13145,
+"props": 67401,
+"deals": 13162,
 "note": "Cuyahoga (Cleveland) and Franklin (Columbus) counties: owner, mailing, use, sale date and price, values."
 },
 "MI": {
@@ -394,8 +394,8 @@
 "areas": [
 "Detroit"
 ],
-"props": 37347,
-"deals": 7216,
+"props": 37346,
+"deals": 7262,
 "note": "Detroit: taxpayer of record, mailing, class, use, zoning, SF, year built, sale date and price, assessed values."
 },
 "IL": {
@@ -424,7 +424,7 @@
 "areas": [
 "Pima"
 ],
-"props": 19809,
+"props": 19808,
 "deals": 0,
 "note": "Pima County (Tucson): owner, mailing, use, full cash value, last recording date. Maricopa (Phoenix) to follow from the assessor download."
 },
@@ -434,8 +434,8 @@
 "areas": [
 "Denver"
 ],
-"props": 19244,
-"deals": 4572,
+"props": 19236,
+"deals": 4589,
 "note": "Denver: owner, mailing, class, zoning, commercial gross/net area, year built, units, appraised and assessed values, last sale date and price."
 },
 "WI": {

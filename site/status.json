@@ -1,147 +1,141 @@
 {
-"generated": "2026-12-05 15:14 UTC",
+"generated": "2026-12-06 01:46 UTC",
 "markets": {
 "AZ": {
-"props": 19809,
+"props": 19808,
 "deals": 0,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "CA": {
 "props": 209395,
 "deals": 43391,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "CO": {
-"props": 19244,
-"deals": 4572,
-"refreshed": "2026-12-04",
+"props": 19236,
+"deals": 4589,
+"refreshed": "2026-12-05",
 "stale": false
 },
 "CT": {
 "props": 127708,
 "deals": 29428,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "DC": {
-"props": 20892,
-"deals": 3369,
-"refreshed": "2026-12-04",
+"props": 20869,
+"deals": 3373,
+"refreshed": "2026-12-05",
 "stale": false
 },
 "FL": {
 "props": 602806,
 "deals": 66063,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "GA": {
 "props": 23524,
 "deals": 0,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "IL": {
 "props": 169044,
 "deals": 36126,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "IN": {
-"props": 20856,
+"props": 20858,
 "deals": 0,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "MA": {
 "props": 229361,
 "deals": 57847,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "MI": {
-"props": 37347,
-"deals": 7216,
-"refreshed": "2026-12-04",
+"props": 37346,
+"deals": 7262,
+"refreshed": "2026-12-05",
 "stale": false
 },
 "MN": {
 "props": 47901,
 "deals": 0,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "NC": {
 "props": 208453,
 "deals": 0,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "NJ": {
 "props": 355763,
 "deals": 133873,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "NY": {
 "props": 269761,
 "deals": 41323,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "NYS": {
 "props": 270362,
 "deals": 0,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "OH": {
-"props": 67211,
-"deals": 13145,
-"refreshed": "2026-12-04",
+"props": 67401,
+"deals": 13162,
+"refreshed": "2026-12-05",
 "stale": false
 },
 "PA": {
 "props": 111317,
 "deals": 27022,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "TX": {
 "props": 302196,
 "deals": 91079,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "VT": {
-"props": 26612,
+"props": 26610,
 "deals": 0,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "WA": {
 "props": 32265,
 "deals": 6654,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 },
 "WI": {
 "props": 7212,
 "deals": 1942,
-"refreshed": "2026-12-04",
+"refreshed": "2026-12-05",
 "stale": false
 }
 },
 "totals": {
-"props": 3179039,
-"deals": 563050
-},
-"watchdog": {
-"checked": "2026-12-05 15:14 UTC",
-"failed_runs_24h": [
-"2026-12-02 FAILED NYC ACRIS full history https://github.com/Conwayterminal/buyer-finder/actions/runs/46818215035"
-]
+"props": 3179196,
+"deals": 563134
 }
 }
