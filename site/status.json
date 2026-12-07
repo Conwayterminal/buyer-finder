@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-06 15:16 UTC",
+"generated": "2026-12-07 18:30 UTC",
 "markets": {
 "AZ": {
 "props": 19808,
@@ -139,7 +139,7 @@
 "deals": 563134
 },
 "watchdog": {
-"checked": "2026-12-06 15:16 UTC",
+"checked": "2026-12-07 18:30 UTC",
 "failed_runs_24h": [
 "2026-12-02 FAILED NYC ACRIS full history https://github.com/Conwayterminal/buyer-finder/actions/runs/46818215035"
 ]
