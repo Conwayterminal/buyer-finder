@@ -1,0 +1,141 @@
+{
+"generated": "2026-12-12 03:12 UTC",
+"markets": {
+"AZ": {
+"props": 19808,
+"deals": 0,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"CA": {
+"props": 209393,
+"deals": 43399,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"CO": {
+"props": 19236,
+"deals": 4589,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"CT": {
+"props": 127708,
+"deals": 29428,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"DC": {
+"props": 20869,
+"deals": 3373,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"FL": {
+"props": 602806,
+"deals": 66063,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"GA": {
+"props": 23524,
+"deals": 0,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"IL": {
+"props": 169026,
+"deals": 38074,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"IN": {
+"props": 20858,
+"deals": 0,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"MA": {
+"props": 229361,
+"deals": 57847,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"MI": {
+"props": 37346,
+"deals": 7262,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"MN": {
+"props": 47901,
+"deals": 0,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"NC": {
+"props": 208453,
+"deals": 0,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"NJ": {
+"props": 355763,
+"deals": 133873,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"NY": {
+"props": 269761,
+"deals": 41877,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"NYS": {
+"props": 270362,
+"deals": 0,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"OH": {
+"props": 67401,
+"deals": 13162,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"PA": {
+"props": 111317,
+"deals": 27022,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"TX": {
+"props": 302183,
+"deals": 91182,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"VT": {
+"props": 26610,
+"deals": 0,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"WA": {
+"props": 32247,
+"deals": 6658,
+"refreshed": "2026-12-11",
+"stale": false
+},
+"WI": {
+"props": 7212,
+"deals": 1944,
+"refreshed": "2026-12-11",
+"stale": false
+}
+},
+"totals": {
+"props": 3179145,
+"deals": 565753
+}
+}
