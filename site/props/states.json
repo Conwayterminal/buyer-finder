@@ -5,8 +5,8 @@
 "areas": [
 "District Of Columbia"
 ],
-"props": 20869,
-"deals": 3373,
+"props": 20854,
+"deals": 3384,
 "note": "DC lots with owner, care-of, use, assessed value, last sale date and price."
 },
 "VT": {
@@ -271,7 +271,7 @@
 "Woodstock",
 "Worcester"
 ],
-"props": 26610,
+"props": 26604,
 "deals": 0,
 "note": "Vermont grand list: owner, mailing, category, listed value; no sale dates in the statewide layer."
 },
@@ -322,7 +322,6 @@
 "Guilford",
 "Halifax",
 "Harnett",
-"Haywood",
 "Henderson",
 "Hertford",
 "Iredell",
@@ -353,7 +352,7 @@
 "Wilson",
 "Yadkin"
 ],
-"props": 206981,
+"props": 203740,
 "deals": 0,
 "note": "NC OneMap has owner, mailing, use, value and sale date; sale prices are not in the statewide layer."
 },
@@ -373,7 +372,7 @@
 "areas": [
 "Marion"
 ],
-"props": 20858,
+"props": 20857,
 "deals": 0,
 "note": "Marion County (Indianapolis): owner, mailing, property class, assessed values."
 },
@@ -384,8 +383,8 @@
 "Cuyahoga",
 "Franklin"
 ],
-"props": 67401,
-"deals": 13162,
+"props": 67528,
+"deals": 13193,
 "note": "Cuyahoga (Cleveland) and Franklin (Columbus) counties: owner, mailing, use, sale date and price, values."
 },
 "MI": {
@@ -394,8 +393,8 @@
 "areas": [
 "Detroit"
 ],
-"props": 37346,
-"deals": 7262,
+"props": 37345,
+"deals": 7320,
 "note": "Detroit: taxpayer of record, mailing, class, use, zoning, SF, year built, sale date and price, assessed values."
 },
 "IL": {
@@ -434,8 +433,8 @@
 "areas": [
 "Denver"
 ],
-"props": 19236,
-"deals": 4589,
+"props": 19255,
+"deals": 4606,
 "note": "Denver: owner, mailing, class, zoning, commercial gross/net area, year built, units, appraised and assessed values, last sale date and price."
 },
 "WI": {
