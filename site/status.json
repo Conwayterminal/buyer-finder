@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-16 16:43 UTC",
+"generated": "2026-12-17 12:25 UTC",
 "markets": {
 "AZ": {
 "props": 19808,
@@ -139,7 +139,7 @@
 "deals": 566449
 },
 "watchdog": {
-"checked": "2026-12-16 16:43 UTC",
+"checked": "2026-12-17 12:25 UTC",
 "failed_runs_24h": [
 "2026-12-14 FAILED NYC DOB owner contacts (all lots) https://github.com/Conwayterminal/buyer-finder/actions/runs/49185862579",
 "2026-12-11 FAILED pages build and deployment https://github.com/Conwayterminal/buyer-finder/actions/runs/48705324778",
