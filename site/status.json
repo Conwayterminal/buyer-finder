@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-26 23:32 UTC",
+"generated": "2026-12-27 12:42 UTC",
 "markets": {
 "AZ": {
 "props": 19869,
@@ -137,5 +137,9 @@
 "totals": {
 "props": 3178787,
 "deals": 565695
+},
+"watchdog": {
+"checked": "2026-12-27 12:42 UTC",
+"failed_runs_24h": []
 }
 }
